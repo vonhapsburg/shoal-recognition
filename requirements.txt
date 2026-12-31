@@ -1,0 +1,5 @@
+numpy
+Pillow
+# optional accelerators (used automatically when present)
+# scipy
+# scikit-image
